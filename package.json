@@ -1,0 +1,20 @@
+{
+  "name": "test02",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {  
+   "mitest": "cypress open --browser electron",
+    "test2": "cypress run --spec cypress/e2e/test_select.cy.js --headed",
+    "test3": "cypress run --spec cypress/e2e/test_select.cy.js --headless",  
+    "mitest2": "cypress open --browser chrome"
+
+  },
+
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cypress": "^13.13.0"
+  }
+}
