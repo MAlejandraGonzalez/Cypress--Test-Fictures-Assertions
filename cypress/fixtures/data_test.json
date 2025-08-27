@@ -1,0 +1,24 @@
+[
+{
+  "usuario": "Ana",
+  "clave": "555Clave_Ultra_secreta",
+  "mail": "ana@gmail.com"
+},
+{
+  "usuario": "María",
+  "clave": "Clave_Secreta",
+  "mail": "maria@gmail.com"
+},
+{
+  "usuario": "Daniel",
+  "clave": "Clave_Ultra_secreta",
+  "mail": "daniel@gmail.com"
+},
+{
+  "usuario": "Juan",
+  "clave": "Clave_Ultra_secreta",
+  "mail": "juan@gmail.com"
+}
+]
+
+
